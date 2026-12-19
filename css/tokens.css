@@ -1,0 +1,95 @@
+/* ============================================
+   Household Chore Wheel — Design Tokens
+   ============================================ */
+:root {
+  --font-display: 'Fredoka', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Light theme — warm, friendly, bright */
+  --bg-canvas: #FBF8F3;
+  --bg-surface: #FFFFFF;
+  --bg-surface-2: #F5F0E8;
+  --bg-surface-hover: #EFE9DF;
+  --bg-glass: rgba(255, 255, 255, 0.84);
+  --border-subtle: #EAE2D5;
+  --border-strong: #D9CEBC;
+
+  --text-primary: #1F2430;
+  --text-secondary: #5A6273;
+  --text-muted: #848B9B;
+  --text-inverse: #FFFFFF;
+
+  /* Brand & Accent */
+  --primary: #FF6B4A;
+  --primary-hover: #F25533;
+  --primary-soft: rgba(255, 107, 74, 0.12);
+  --secondary: #14B8A6;
+  --secondary-soft: rgba(20, 184, 166, 0.13);
+  --accent-amber: #F59E0B;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+  --accent-violet: #8B5CF6;
+  --accent-violet-soft: rgba(139, 92, 246, 0.13);
+  --accent-blue: #3B82F6;
+  --accent-blue-soft: rgba(59, 130, 246, 0.12);
+
+  /* Semantic */
+  --success: #10B981;
+  --success-soft: rgba(16, 185, 129, 0.13);
+  --warning: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.15);
+  --danger: #EF4444;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(31, 36, 48, 0.04);
+  --shadow-sm: 0 2px 8px rgba(31, 36, 48, 0.06), 0 1px 2px rgba(31, 36, 48, 0.04);
+  --shadow-md: 0 8px 24px rgba(31, 36, 48, 0.08), 0 2px 6px rgba(31, 36, 48, 0.04);
+  --shadow-lg: 0 18px 44px rgba(31, 36, 48, 0.12), 0 4px 12px rgba(31, 36, 48, 0.05);
+  --shadow-glow: 0 10px 30px rgba(255, 107, 74, 0.34);
+
+  /* Layout */
+  --sidebar-width: 256px;
+  --topbar-height: 68px;
+  --bottom-nav-height: 68px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0F121A;
+  --bg-surface: #171B26;
+  --bg-surface-2: #1E2433;
+  --bg-surface-hover: #252C3E;
+  --bg-glass: rgba(23, 27, 38, 0.85);
+  --border-subtle: #262E41;
+  --border-strong: #343E57;
+
+  --text-primary: #F3F5FA;
+  --text-secondary: #A9B2C5;
+  --text-muted: #727D95;
+  --text-inverse: #0F121A;
+
+  --primary-soft: rgba(255, 107, 74, 0.18);
+  --secondary-soft: rgba(20, 184, 166, 0.18);
+  --accent-amber-soft: rgba(245, 158, 11, 0.18);
+  --accent-violet-soft: rgba(139, 92, 246, 0.18);
+  --accent-blue-soft: rgba(59, 130, 246, 0.18);
+  --success-soft: rgba(16, 185, 129, 0.18);
+  --warning-soft: rgba(245, 158, 11, 0.18);
+  --danger-soft: rgba(239, 68, 68, 0.18);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 10px 30px rgba(255, 107, 74, 0.28);
+}
